@@ -1,0 +1,2427 @@
+{
+  "reference_resolution": {
+    "width": 480,
+    "height": 270
+  },
+  "license": "Original Procedural Pixel Art (EvoVerse Project)",
+  "tilesets": [
+    {
+      "id": "overworld_tiles",
+      "path": "/assets/tilesets/overworld_tiles.png",
+      "frameWidth": 16,
+      "frameHeight": 16
+    }
+  ],
+  "characters": [
+    {
+      "id": "player_azure",
+      "path": "/assets/sprites/player_azure.png",
+      "frameWidth": 32,
+      "frameHeight": 32,
+      "animations": {
+        "idle": {
+          "range": [
+            0,
+            1
+          ],
+          "fps": 2,
+          "loop": true
+        },
+        "walk": {
+          "range": [
+            2,
+            3
+          ],
+          "fps": 8,
+          "loop": true
+        },
+        "run": {
+          "range": [
+            4,
+            5
+          ],
+          "fps": 14,
+          "loop": true
+        },
+        "action": {
+          "row": 4,
+          "fps": 8,
+          "loop": false
+        }
+      }
+    },
+    {
+      "id": "player_crimson",
+      "path": "/assets/sprites/player_crimson.png",
+      "frameWidth": 32,
+      "frameHeight": 32,
+      "animations": {
+        "idle": {
+          "range": [
+            0,
+            1
+          ],
+          "fps": 2,
+          "loop": true
+        },
+        "walk": {
+          "range": [
+            2,
+            3
+          ],
+          "fps": 8,
+          "loop": true
+        },
+        "run": {
+          "range": [
+            4,
+            5
+          ],
+          "fps": 14,
+          "loop": true
+        },
+        "action": {
+          "row": 4,
+          "fps": 8,
+          "loop": false
+        }
+      }
+    },
+    {
+      "id": "player_emerald",
+      "path": "/assets/sprites/player_emerald.png",
+      "frameWidth": 32,
+      "frameHeight": 32,
+      "animations": {
+        "idle": {
+          "range": [
+            0,
+            1
+          ],
+          "fps": 2,
+          "loop": true
+        },
+        "walk": {
+          "range": [
+            2,
+            3
+          ],
+          "fps": 8,
+          "loop": true
+        },
+        "run": {
+          "range": [
+            4,
+            5
+          ],
+          "fps": 14,
+          "loop": true
+        },
+        "action": {
+          "row": 4,
+          "fps": 8,
+          "loop": false
+        }
+      }
+    },
+    {
+      "id": "player_amber",
+      "path": "/assets/sprites/player_amber.png",
+      "frameWidth": 32,
+      "frameHeight": 32,
+      "animations": {
+        "idle": {
+          "range": [
+            0,
+            1
+          ],
+          "fps": 2,
+          "loop": true
+        },
+        "walk": {
+          "range": [
+            2,
+            3
+          ],
+          "fps": 8,
+          "loop": true
+        },
+        "run": {
+          "range": [
+            4,
+            5
+          ],
+          "fps": 14,
+          "loop": true
+        },
+        "action": {
+          "row": 4,
+          "fps": 8,
+          "loop": false
+        }
+      }
+    },
+    {
+      "id": "npc_professor",
+      "path": "/assets/sprites/npc_professor.png",
+      "frameWidth": 32,
+      "frameHeight": 32,
+      "animations": {
+        "idle": {
+          "range": [
+            0,
+            1
+          ],
+          "fps": 2,
+          "loop": true
+        },
+        "walk": {
+          "range": [
+            2,
+            3
+          ],
+          "fps": 8,
+          "loop": true
+        },
+        "run": {
+          "range": [
+            4,
+            5
+          ],
+          "fps": 14,
+          "loop": true
+        },
+        "action": {
+          "row": 4,
+          "fps": 8,
+          "loop": false
+        }
+      }
+    },
+    {
+      "id": "npc_rival_kai",
+      "path": "/assets/sprites/npc_rival_kai.png",
+      "frameWidth": 32,
+      "frameHeight": 32,
+      "animations": {
+        "idle": {
+          "range": [
+            0,
+            1
+          ],
+          "fps": 2,
+          "loop": true
+        },
+        "walk": {
+          "range": [
+            2,
+            3
+          ],
+          "fps": 8,
+          "loop": true
+        },
+        "run": {
+          "range": [
+            4,
+            5
+          ],
+          "fps": 14,
+          "loop": true
+        },
+        "action": {
+          "row": 4,
+          "fps": 8,
+          "loop": false
+        }
+      }
+    },
+    {
+      "id": "npc_rival_lyra",
+      "path": "/assets/sprites/npc_rival_lyra.png",
+      "frameWidth": 32,
+      "frameHeight": 32,
+      "animations": {
+        "idle": {
+          "range": [
+            0,
+            1
+          ],
+          "fps": 2,
+          "loop": true
+        },
+        "walk": {
+          "range": [
+            2,
+            3
+          ],
+          "fps": 8,
+          "loop": true
+        },
+        "run": {
+          "range": [
+            4,
+            5
+          ],
+          "fps": 14,
+          "loop": true
+        },
+        "action": {
+          "row": 4,
+          "fps": 8,
+          "loop": false
+        }
+      }
+    },
+    {
+      "id": "npc_rival_thorne",
+      "path": "/assets/sprites/npc_rival_thorne.png",
+      "frameWidth": 32,
+      "frameHeight": 32,
+      "animations": {
+        "idle": {
+          "range": [
+            0,
+            1
+          ],
+          "fps": 2,
+          "loop": true
+        },
+        "walk": {
+          "range": [
+            2,
+            3
+          ],
+          "fps": 8,
+          "loop": true
+        },
+        "run": {
+          "range": [
+            4,
+            5
+          ],
+          "fps": 14,
+          "loop": true
+        },
+        "action": {
+          "row": 4,
+          "fps": 8,
+          "loop": false
+        }
+      }
+    },
+    {
+      "id": "npc_rival_mira",
+      "path": "/assets/sprites/npc_rival_mira.png",
+      "frameWidth": 32,
+      "frameHeight": 32,
+      "animations": {
+        "idle": {
+          "range": [
+            0,
+            1
+          ],
+          "fps": 2,
+          "loop": true
+        },
+        "walk": {
+          "range": [
+            2,
+            3
+          ],
+          "fps": 8,
+          "loop": true
+        },
+        "run": {
+          "range": [
+            4,
+            5
+          ],
+          "fps": 14,
+          "loop": true
+        },
+        "action": {
+          "row": 4,
+          "fps": 8,
+          "loop": false
+        }
+      }
+    },
+    {
+      "id": "npc_rival_zephyr",
+      "path": "/assets/sprites/npc_rival_zephyr.png",
+      "frameWidth": 32,
+      "frameHeight": 32,
+      "animations": {
+        "idle": {
+          "range": [
+            0,
+            1
+          ],
+          "fps": 2,
+          "loop": true
+        },
+        "walk": {
+          "range": [
+            2,
+            3
+          ],
+          "fps": 8,
+          "loop": true
+        },
+        "run": {
+          "range": [
+            4,
+            5
+          ],
+          "fps": 14,
+          "loop": true
+        },
+        "action": {
+          "row": 4,
+          "fps": 8,
+          "loop": false
+        }
+      }
+    },
+    {
+      "id": "npc_nurse",
+      "path": "/assets/sprites/npc_nurse.png",
+      "frameWidth": 32,
+      "frameHeight": 32,
+      "animations": {
+        "idle": {
+          "range": [
+            0,
+            1
+          ],
+          "fps": 2,
+          "loop": true
+        },
+        "walk": {
+          "range": [
+            2,
+            3
+          ],
+          "fps": 8,
+          "loop": true
+        },
+        "run": {
+          "range": [
+            4,
+            5
+          ],
+          "fps": 14,
+          "loop": true
+        },
+        "action": {
+          "row": 4,
+          "fps": 8,
+          "loop": false
+        }
+      }
+    },
+    {
+      "id": "npc_merchant",
+      "path": "/assets/sprites/npc_merchant.png",
+      "frameWidth": 32,
+      "frameHeight": 32,
+      "animations": {
+        "idle": {
+          "range": [
+            0,
+            1
+          ],
+          "fps": 2,
+          "loop": true
+        },
+        "walk": {
+          "range": [
+            2,
+            3
+          ],
+          "fps": 8,
+          "loop": true
+        },
+        "run": {
+          "range": [
+            4,
+            5
+          ],
+          "fps": 14,
+          "loop": true
+        },
+        "action": {
+          "row": 4,
+          "fps": 8,
+          "loop": false
+        }
+      }
+    },
+    {
+      "id": "npc_villager",
+      "path": "/assets/sprites/npc_villager.png",
+      "frameWidth": 32,
+      "frameHeight": 32,
+      "animations": {
+        "idle": {
+          "range": [
+            0,
+            1
+          ],
+          "fps": 2,
+          "loop": true
+        },
+        "walk": {
+          "range": [
+            2,
+            3
+          ],
+          "fps": 8,
+          "loop": true
+        },
+        "run": {
+          "range": [
+            4,
+            5
+          ],
+          "fps": 14,
+          "loop": true
+        },
+        "action": {
+          "row": 4,
+          "fps": 8,
+          "loop": false
+        }
+      }
+    },
+    {
+      "id": "npc_gym_leader",
+      "path": "/assets/sprites/npc_gym_leader.png",
+      "frameWidth": 32,
+      "frameHeight": 32,
+      "animations": {
+        "idle": {
+          "range": [
+            0,
+            1
+          ],
+          "fps": 2,
+          "loop": true
+        },
+        "walk": {
+          "range": [
+            2,
+            3
+          ],
+          "fps": 8,
+          "loop": true
+        },
+        "run": {
+          "range": [
+            4,
+            5
+          ],
+          "fps": 14,
+          "loop": true
+        },
+        "action": {
+          "row": 4,
+          "fps": 8,
+          "loop": false
+        }
+      }
+    }
+  ],
+  "creatures": [
+    {
+      "id": "001_pyrokit",
+      "path": "/assets/creatures/001_pyrokit_sheet.png",
+      "portraitPath": "/assets/creatures/001_pyrokit.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "animations": {
+        "front_idle": {
+          "frames": [
+            0,
+            1
+          ],
+          "fps": 3,
+          "loop": true
+        },
+        "front_walk": {
+          "frames": [
+            2,
+            3
+          ],
+          "fps": 7,
+          "loop": true
+        },
+        "front_attack": {
+          "frames": [
+            4,
+            5
+          ],
+          "fps": 10,
+          "loop": false
+        },
+        "front_hit": {
+          "frames": [
+            6
+          ],
+          "fps": 6,
+          "loop": false
+        },
+        "front_faint": {
+          "frames": [
+            7
+          ],
+          "fps": 4,
+          "loop": false
+        },
+        "back_idle": {
+          "frames": [
+            8,
+            9
+          ],
+          "fps": 3,
+          "loop": true
+        },
+        "back_attack": {
+          "frames": [
+            12,
+            13
+          ],
+          "fps": 10,
+          "loop": false
+        }
+      }
+    },
+    {
+      "id": "002_blazelyn",
+      "path": "/assets/creatures/002_blazelyn_sheet.png",
+      "portraitPath": "/assets/creatures/002_blazelyn.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "animations": {
+        "front_idle": {
+          "frames": [
+            0,
+            1
+          ],
+          "fps": 3,
+          "loop": true
+        },
+        "front_walk": {
+          "frames": [
+            2,
+            3
+          ],
+          "fps": 7,
+          "loop": true
+        },
+        "front_attack": {
+          "frames": [
+            4,
+            5
+          ],
+          "fps": 10,
+          "loop": false
+        },
+        "front_hit": {
+          "frames": [
+            6
+          ],
+          "fps": 6,
+          "loop": false
+        },
+        "front_faint": {
+          "frames": [
+            7
+          ],
+          "fps": 4,
+          "loop": false
+        },
+        "back_idle": {
+          "frames": [
+            8,
+            9
+          ],
+          "fps": 3,
+          "loop": true
+        },
+        "back_attack": {
+          "frames": [
+            12,
+            13
+          ],
+          "fps": 10,
+          "loop": false
+        }
+      }
+    },
+    {
+      "id": "003_volcanox",
+      "path": "/assets/creatures/003_volcanox_sheet.png",
+      "portraitPath": "/assets/creatures/003_volcanox.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "animations": {
+        "front_idle": {
+          "frames": [
+            0,
+            1
+          ],
+          "fps": 3,
+          "loop": true
+        },
+        "front_walk": {
+          "frames": [
+            2,
+            3
+          ],
+          "fps": 7,
+          "loop": true
+        },
+        "front_attack": {
+          "frames": [
+            4,
+            5
+          ],
+          "fps": 10,
+          "loop": false
+        },
+        "front_hit": {
+          "frames": [
+            6
+          ],
+          "fps": 6,
+          "loop": false
+        },
+        "front_faint": {
+          "frames": [
+            7
+          ],
+          "fps": 4,
+          "loop": false
+        },
+        "back_idle": {
+          "frames": [
+            8,
+            9
+          ],
+          "fps": 3,
+          "loop": true
+        },
+        "back_attack": {
+          "frames": [
+            12,
+            13
+          ],
+          "fps": 10,
+          "loop": false
+        }
+      }
+    },
+    {
+      "id": "004_aquafin",
+      "path": "/assets/creatures/004_aquafin_sheet.png",
+      "portraitPath": "/assets/creatures/004_aquafin.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "animations": {
+        "front_idle": {
+          "frames": [
+            0,
+            1
+          ],
+          "fps": 3,
+          "loop": true
+        },
+        "front_walk": {
+          "frames": [
+            2,
+            3
+          ],
+          "fps": 7,
+          "loop": true
+        },
+        "front_attack": {
+          "frames": [
+            4,
+            5
+          ],
+          "fps": 10,
+          "loop": false
+        },
+        "front_hit": {
+          "frames": [
+            6
+          ],
+          "fps": 6,
+          "loop": false
+        },
+        "front_faint": {
+          "frames": [
+            7
+          ],
+          "fps": 4,
+          "loop": false
+        },
+        "back_idle": {
+          "frames": [
+            8,
+            9
+          ],
+          "fps": 3,
+          "loop": true
+        },
+        "back_attack": {
+          "frames": [
+            12,
+            13
+          ],
+          "fps": 10,
+          "loop": false
+        }
+      }
+    },
+    {
+      "id": "005_tidalisk",
+      "path": "/assets/creatures/005_tidalisk_sheet.png",
+      "portraitPath": "/assets/creatures/005_tidalisk.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "animations": {
+        "front_idle": {
+          "frames": [
+            0,
+            1
+          ],
+          "fps": 3,
+          "loop": true
+        },
+        "front_walk": {
+          "frames": [
+            2,
+            3
+          ],
+          "fps": 7,
+          "loop": true
+        },
+        "front_attack": {
+          "frames": [
+            4,
+            5
+          ],
+          "fps": 10,
+          "loop": false
+        },
+        "front_hit": {
+          "frames": [
+            6
+          ],
+          "fps": 6,
+          "loop": false
+        },
+        "front_faint": {
+          "frames": [
+            7
+          ],
+          "fps": 4,
+          "loop": false
+        },
+        "back_idle": {
+          "frames": [
+            8,
+            9
+          ],
+          "fps": 3,
+          "loop": true
+        },
+        "back_attack": {
+          "frames": [
+            12,
+            13
+          ],
+          "fps": 10,
+          "loop": false
+        }
+      }
+    },
+    {
+      "id": "006_glaciopod",
+      "path": "/assets/creatures/006_glaciopod_sheet.png",
+      "portraitPath": "/assets/creatures/006_glaciopod.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "animations": {
+        "front_idle": {
+          "frames": [
+            0,
+            1
+          ],
+          "fps": 3,
+          "loop": true
+        },
+        "front_walk": {
+          "frames": [
+            2,
+            3
+          ],
+          "fps": 7,
+          "loop": true
+        },
+        "front_attack": {
+          "frames": [
+            4,
+            5
+          ],
+          "fps": 10,
+          "loop": false
+        },
+        "front_hit": {
+          "frames": [
+            6
+          ],
+          "fps": 6,
+          "loop": false
+        },
+        "front_faint": {
+          "frames": [
+            7
+          ],
+          "fps": 4,
+          "loop": false
+        },
+        "back_idle": {
+          "frames": [
+            8,
+            9
+          ],
+          "fps": 3,
+          "loop": true
+        },
+        "back_attack": {
+          "frames": [
+            12,
+            13
+          ],
+          "fps": 10,
+          "loop": false
+        }
+      }
+    },
+    {
+      "id": "007_sproutling",
+      "path": "/assets/creatures/007_sproutling_sheet.png",
+      "portraitPath": "/assets/creatures/007_sproutling.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "animations": {
+        "front_idle": {
+          "frames": [
+            0,
+            1
+          ],
+          "fps": 3,
+          "loop": true
+        },
+        "front_walk": {
+          "frames": [
+            2,
+            3
+          ],
+          "fps": 7,
+          "loop": true
+        },
+        "front_attack": {
+          "frames": [
+            4,
+            5
+          ],
+          "fps": 10,
+          "loop": false
+        },
+        "front_hit": {
+          "frames": [
+            6
+          ],
+          "fps": 6,
+          "loop": false
+        },
+        "front_faint": {
+          "frames": [
+            7
+          ],
+          "fps": 4,
+          "loop": false
+        },
+        "back_idle": {
+          "frames": [
+            8,
+            9
+          ],
+          "fps": 3,
+          "loop": true
+        },
+        "back_attack": {
+          "frames": [
+            12,
+            13
+          ],
+          "fps": 10,
+          "loop": false
+        }
+      }
+    },
+    {
+      "id": "008_floravine",
+      "path": "/assets/creatures/008_floravine_sheet.png",
+      "portraitPath": "/assets/creatures/008_floravine.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "animations": {
+        "front_idle": {
+          "frames": [
+            0,
+            1
+          ],
+          "fps": 3,
+          "loop": true
+        },
+        "front_walk": {
+          "frames": [
+            2,
+            3
+          ],
+          "fps": 7,
+          "loop": true
+        },
+        "front_attack": {
+          "frames": [
+            4,
+            5
+          ],
+          "fps": 10,
+          "loop": false
+        },
+        "front_hit": {
+          "frames": [
+            6
+          ],
+          "fps": 6,
+          "loop": false
+        },
+        "front_faint": {
+          "frames": [
+            7
+          ],
+          "fps": 4,
+          "loop": false
+        },
+        "back_idle": {
+          "frames": [
+            8,
+            9
+          ],
+          "fps": 3,
+          "loop": true
+        },
+        "back_attack": {
+          "frames": [
+            12,
+            13
+          ],
+          "fps": 10,
+          "loop": false
+        }
+      }
+    },
+    {
+      "id": "009_thornwarden",
+      "path": "/assets/creatures/009_thornwarden_sheet.png",
+      "portraitPath": "/assets/creatures/009_thornwarden.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "animations": {
+        "front_idle": {
+          "frames": [
+            0,
+            1
+          ],
+          "fps": 3,
+          "loop": true
+        },
+        "front_walk": {
+          "frames": [
+            2,
+            3
+          ],
+          "fps": 7,
+          "loop": true
+        },
+        "front_attack": {
+          "frames": [
+            4,
+            5
+          ],
+          "fps": 10,
+          "loop": false
+        },
+        "front_hit": {
+          "frames": [
+            6
+          ],
+          "fps": 6,
+          "loop": false
+        },
+        "front_faint": {
+          "frames": [
+            7
+          ],
+          "fps": 4,
+          "loop": false
+        },
+        "back_idle": {
+          "frames": [
+            8,
+            9
+          ],
+          "fps": 3,
+          "loop": true
+        },
+        "back_attack": {
+          "frames": [
+            12,
+            13
+          ],
+          "fps": 10,
+          "loop": false
+        }
+      }
+    },
+    {
+      "id": "010_sparkyote",
+      "path": "/assets/creatures/010_sparkyote_sheet.png",
+      "portraitPath": "/assets/creatures/010_sparkyote.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "animations": {
+        "front_idle": {
+          "frames": [
+            0,
+            1
+          ],
+          "fps": 3,
+          "loop": true
+        },
+        "front_walk": {
+          "frames": [
+            2,
+            3
+          ],
+          "fps": 7,
+          "loop": true
+        },
+        "front_attack": {
+          "frames": [
+            4,
+            5
+          ],
+          "fps": 10,
+          "loop": false
+        },
+        "front_hit": {
+          "frames": [
+            6
+          ],
+          "fps": 6,
+          "loop": false
+        },
+        "front_faint": {
+          "frames": [
+            7
+          ],
+          "fps": 4,
+          "loop": false
+        },
+        "back_idle": {
+          "frames": [
+            8,
+            9
+          ],
+          "fps": 3,
+          "loop": true
+        },
+        "back_attack": {
+          "frames": [
+            12,
+            13
+          ],
+          "fps": 10,
+          "loop": false
+        }
+      }
+    },
+    {
+      "id": "011_voltjaw",
+      "path": "/assets/creatures/011_voltjaw_sheet.png",
+      "portraitPath": "/assets/creatures/011_voltjaw.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "animations": {
+        "front_idle": {
+          "frames": [
+            0,
+            1
+          ],
+          "fps": 3,
+          "loop": true
+        },
+        "front_walk": {
+          "frames": [
+            2,
+            3
+          ],
+          "fps": 7,
+          "loop": true
+        },
+        "front_attack": {
+          "frames": [
+            4,
+            5
+          ],
+          "fps": 10,
+          "loop": false
+        },
+        "front_hit": {
+          "frames": [
+            6
+          ],
+          "fps": 6,
+          "loop": false
+        },
+        "front_faint": {
+          "frames": [
+            7
+          ],
+          "fps": 4,
+          "loop": false
+        },
+        "back_idle": {
+          "frames": [
+            8,
+            9
+          ],
+          "fps": 3,
+          "loop": true
+        },
+        "back_attack": {
+          "frames": [
+            12,
+            13
+          ],
+          "fps": 10,
+          "loop": false
+        }
+      }
+    },
+    {
+      "id": "012_pebblor",
+      "path": "/assets/creatures/012_pebblor_sheet.png",
+      "portraitPath": "/assets/creatures/012_pebblor.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "animations": {
+        "front_idle": {
+          "frames": [
+            0,
+            1
+          ],
+          "fps": 3,
+          "loop": true
+        },
+        "front_walk": {
+          "frames": [
+            2,
+            3
+          ],
+          "fps": 7,
+          "loop": true
+        },
+        "front_attack": {
+          "frames": [
+            4,
+            5
+          ],
+          "fps": 10,
+          "loop": false
+        },
+        "front_hit": {
+          "frames": [
+            6
+          ],
+          "fps": 6,
+          "loop": false
+        },
+        "front_faint": {
+          "frames": [
+            7
+          ],
+          "fps": 4,
+          "loop": false
+        },
+        "back_idle": {
+          "frames": [
+            8,
+            9
+          ],
+          "fps": 3,
+          "loop": true
+        },
+        "back_attack": {
+          "frames": [
+            12,
+            13
+          ],
+          "fps": 10,
+          "loop": false
+        }
+      }
+    },
+    {
+      "id": "013_granitusk",
+      "path": "/assets/creatures/013_granitusk_sheet.png",
+      "portraitPath": "/assets/creatures/013_granitusk.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "animations": {
+        "front_idle": {
+          "frames": [
+            0,
+            1
+          ],
+          "fps": 3,
+          "loop": true
+        },
+        "front_walk": {
+          "frames": [
+            2,
+            3
+          ],
+          "fps": 7,
+          "loop": true
+        },
+        "front_attack": {
+          "frames": [
+            4,
+            5
+          ],
+          "fps": 10,
+          "loop": false
+        },
+        "front_hit": {
+          "frames": [
+            6
+          ],
+          "fps": 6,
+          "loop": false
+        },
+        "front_faint": {
+          "frames": [
+            7
+          ],
+          "fps": 4,
+          "loop": false
+        },
+        "back_idle": {
+          "frames": [
+            8,
+            9
+          ],
+          "fps": 3,
+          "loop": true
+        },
+        "back_attack": {
+          "frames": [
+            12,
+            13
+          ],
+          "fps": 10,
+          "loop": false
+        }
+      }
+    },
+    {
+      "id": "014_zephyrix",
+      "path": "/assets/creatures/014_zephyrix_sheet.png",
+      "portraitPath": "/assets/creatures/014_zephyrix.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "animations": {
+        "front_idle": {
+          "frames": [
+            0,
+            1
+          ],
+          "fps": 3,
+          "loop": true
+        },
+        "front_walk": {
+          "frames": [
+            2,
+            3
+          ],
+          "fps": 7,
+          "loop": true
+        },
+        "front_attack": {
+          "frames": [
+            4,
+            5
+          ],
+          "fps": 10,
+          "loop": false
+        },
+        "front_hit": {
+          "frames": [
+            6
+          ],
+          "fps": 6,
+          "loop": false
+        },
+        "front_faint": {
+          "frames": [
+            7
+          ],
+          "fps": 4,
+          "loop": false
+        },
+        "back_idle": {
+          "frames": [
+            8,
+            9
+          ],
+          "fps": 3,
+          "loop": true
+        },
+        "back_attack": {
+          "frames": [
+            12,
+            13
+          ],
+          "fps": 10,
+          "loop": false
+        }
+      }
+    },
+    {
+      "id": "015_galehawk",
+      "path": "/assets/creatures/015_galehawk_sheet.png",
+      "portraitPath": "/assets/creatures/015_galehawk.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "animations": {
+        "front_idle": {
+          "frames": [
+            0,
+            1
+          ],
+          "fps": 3,
+          "loop": true
+        },
+        "front_walk": {
+          "frames": [
+            2,
+            3
+          ],
+          "fps": 7,
+          "loop": true
+        },
+        "front_attack": {
+          "frames": [
+            4,
+            5
+          ],
+          "fps": 10,
+          "loop": false
+        },
+        "front_hit": {
+          "frames": [
+            6
+          ],
+          "fps": 6,
+          "loop": false
+        },
+        "front_faint": {
+          "frames": [
+            7
+          ],
+          "fps": 4,
+          "loop": false
+        },
+        "back_idle": {
+          "frames": [
+            8,
+            9
+          ],
+          "fps": 3,
+          "loop": true
+        },
+        "back_attack": {
+          "frames": [
+            12,
+            13
+          ],
+          "fps": 10,
+          "loop": false
+        }
+      }
+    },
+    {
+      "id": "016_shadeloom",
+      "path": "/assets/creatures/016_shadeloom_sheet.png",
+      "portraitPath": "/assets/creatures/016_shadeloom.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "animations": {
+        "front_idle": {
+          "frames": [
+            0,
+            1
+          ],
+          "fps": 3,
+          "loop": true
+        },
+        "front_walk": {
+          "frames": [
+            2,
+            3
+          ],
+          "fps": 7,
+          "loop": true
+        },
+        "front_attack": {
+          "frames": [
+            4,
+            5
+          ],
+          "fps": 10,
+          "loop": false
+        },
+        "front_hit": {
+          "frames": [
+            6
+          ],
+          "fps": 6,
+          "loop": false
+        },
+        "front_faint": {
+          "frames": [
+            7
+          ],
+          "fps": 4,
+          "loop": false
+        },
+        "back_idle": {
+          "frames": [
+            8,
+            9
+          ],
+          "fps": 3,
+          "loop": true
+        },
+        "back_attack": {
+          "frames": [
+            12,
+            13
+          ],
+          "fps": 10,
+          "loop": false
+        }
+      }
+    },
+    {
+      "id": "017_umbraphant",
+      "path": "/assets/creatures/017_umbraphant_sheet.png",
+      "portraitPath": "/assets/creatures/017_umbraphant.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "animations": {
+        "front_idle": {
+          "frames": [
+            0,
+            1
+          ],
+          "fps": 3,
+          "loop": true
+        },
+        "front_walk": {
+          "frames": [
+            2,
+            3
+          ],
+          "fps": 7,
+          "loop": true
+        },
+        "front_attack": {
+          "frames": [
+            4,
+            5
+          ],
+          "fps": 10,
+          "loop": false
+        },
+        "front_hit": {
+          "frames": [
+            6
+          ],
+          "fps": 6,
+          "loop": false
+        },
+        "front_faint": {
+          "frames": [
+            7
+          ],
+          "fps": 4,
+          "loop": false
+        },
+        "back_idle": {
+          "frames": [
+            8,
+            9
+          ],
+          "fps": 3,
+          "loop": true
+        },
+        "back_attack": {
+          "frames": [
+            12,
+            13
+          ],
+          "fps": 10,
+          "loop": false
+        }
+      }
+    },
+    {
+      "id": "018_lumifly",
+      "path": "/assets/creatures/018_lumifly_sheet.png",
+      "portraitPath": "/assets/creatures/018_lumifly.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "animations": {
+        "front_idle": {
+          "frames": [
+            0,
+            1
+          ],
+          "fps": 3,
+          "loop": true
+        },
+        "front_walk": {
+          "frames": [
+            2,
+            3
+          ],
+          "fps": 7,
+          "loop": true
+        },
+        "front_attack": {
+          "frames": [
+            4,
+            5
+          ],
+          "fps": 10,
+          "loop": false
+        },
+        "front_hit": {
+          "frames": [
+            6
+          ],
+          "fps": 6,
+          "loop": false
+        },
+        "front_faint": {
+          "frames": [
+            7
+          ],
+          "fps": 4,
+          "loop": false
+        },
+        "back_idle": {
+          "frames": [
+            8,
+            9
+          ],
+          "fps": 3,
+          "loop": true
+        },
+        "back_attack": {
+          "frames": [
+            12,
+            13
+          ],
+          "fps": 10,
+          "loop": false
+        }
+      }
+    },
+    {
+      "id": "019_solarmoth",
+      "path": "/assets/creatures/019_solarmoth_sheet.png",
+      "portraitPath": "/assets/creatures/019_solarmoth.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "animations": {
+        "front_idle": {
+          "frames": [
+            0,
+            1
+          ],
+          "fps": 3,
+          "loop": true
+        },
+        "front_walk": {
+          "frames": [
+            2,
+            3
+          ],
+          "fps": 7,
+          "loop": true
+        },
+        "front_attack": {
+          "frames": [
+            4,
+            5
+          ],
+          "fps": 10,
+          "loop": false
+        },
+        "front_hit": {
+          "frames": [
+            6
+          ],
+          "fps": 6,
+          "loop": false
+        },
+        "front_faint": {
+          "frames": [
+            7
+          ],
+          "fps": 4,
+          "loop": false
+        },
+        "back_idle": {
+          "frames": [
+            8,
+            9
+          ],
+          "fps": 3,
+          "loop": true
+        },
+        "back_attack": {
+          "frames": [
+            12,
+            13
+          ],
+          "fps": 10,
+          "loop": false
+        }
+      }
+    },
+    {
+      "id": "020_frostcub",
+      "path": "/assets/creatures/020_frostcub_sheet.png",
+      "portraitPath": "/assets/creatures/020_frostcub.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "animations": {
+        "front_idle": {
+          "frames": [
+            0,
+            1
+          ],
+          "fps": 3,
+          "loop": true
+        },
+        "front_walk": {
+          "frames": [
+            2,
+            3
+          ],
+          "fps": 7,
+          "loop": true
+        },
+        "front_attack": {
+          "frames": [
+            4,
+            5
+          ],
+          "fps": 10,
+          "loop": false
+        },
+        "front_hit": {
+          "frames": [
+            6
+          ],
+          "fps": 6,
+          "loop": false
+        },
+        "front_faint": {
+          "frames": [
+            7
+          ],
+          "fps": 4,
+          "loop": false
+        },
+        "back_idle": {
+          "frames": [
+            8,
+            9
+          ],
+          "fps": 3,
+          "loop": true
+        },
+        "back_attack": {
+          "frames": [
+            12,
+            13
+          ],
+          "fps": 10,
+          "loop": false
+        }
+      }
+    },
+    {
+      "id": "021_cryobear",
+      "path": "/assets/creatures/021_cryobear_sheet.png",
+      "portraitPath": "/assets/creatures/021_cryobear.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "animations": {
+        "front_idle": {
+          "frames": [
+            0,
+            1
+          ],
+          "fps": 3,
+          "loop": true
+        },
+        "front_walk": {
+          "frames": [
+            2,
+            3
+          ],
+          "fps": 7,
+          "loop": true
+        },
+        "front_attack": {
+          "frames": [
+            4,
+            5
+          ],
+          "fps": 10,
+          "loop": false
+        },
+        "front_hit": {
+          "frames": [
+            6
+          ],
+          "fps": 6,
+          "loop": false
+        },
+        "front_faint": {
+          "frames": [
+            7
+          ],
+          "fps": 4,
+          "loop": false
+        },
+        "back_idle": {
+          "frames": [
+            8,
+            9
+          ],
+          "fps": 3,
+          "loop": true
+        },
+        "back_attack": {
+          "frames": [
+            12,
+            13
+          ],
+          "fps": 10,
+          "loop": false
+        }
+      }
+    },
+    {
+      "id": "022_venomaw",
+      "path": "/assets/creatures/022_venomaw_sheet.png",
+      "portraitPath": "/assets/creatures/022_venomaw.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "animations": {
+        "front_idle": {
+          "frames": [
+            0,
+            1
+          ],
+          "fps": 3,
+          "loop": true
+        },
+        "front_walk": {
+          "frames": [
+            2,
+            3
+          ],
+          "fps": 7,
+          "loop": true
+        },
+        "front_attack": {
+          "frames": [
+            4,
+            5
+          ],
+          "fps": 10,
+          "loop": false
+        },
+        "front_hit": {
+          "frames": [
+            6
+          ],
+          "fps": 6,
+          "loop": false
+        },
+        "front_faint": {
+          "frames": [
+            7
+          ],
+          "fps": 4,
+          "loop": false
+        },
+        "back_idle": {
+          "frames": [
+            8,
+            9
+          ],
+          "fps": 3,
+          "loop": true
+        },
+        "back_attack": {
+          "frames": [
+            12,
+            13
+          ],
+          "fps": 10,
+          "loop": false
+        }
+      }
+    },
+    {
+      "id": "023_toxigon",
+      "path": "/assets/creatures/023_toxigon_sheet.png",
+      "portraitPath": "/assets/creatures/023_toxigon.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "animations": {
+        "front_idle": {
+          "frames": [
+            0,
+            1
+          ],
+          "fps": 3,
+          "loop": true
+        },
+        "front_walk": {
+          "frames": [
+            2,
+            3
+          ],
+          "fps": 7,
+          "loop": true
+        },
+        "front_attack": {
+          "frames": [
+            4,
+            5
+          ],
+          "fps": 10,
+          "loop": false
+        },
+        "front_hit": {
+          "frames": [
+            6
+          ],
+          "fps": 6,
+          "loop": false
+        },
+        "front_faint": {
+          "frames": [
+            7
+          ],
+          "fps": 4,
+          "loop": false
+        },
+        "back_idle": {
+          "frames": [
+            8,
+            9
+          ],
+          "fps": 3,
+          "loop": true
+        },
+        "back_attack": {
+          "frames": [
+            12,
+            13
+          ],
+          "fps": 10,
+          "loop": false
+        }
+      }
+    },
+    {
+      "id": "024_cogling",
+      "path": "/assets/creatures/024_cogling_sheet.png",
+      "portraitPath": "/assets/creatures/024_cogling.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "animations": {
+        "front_idle": {
+          "frames": [
+            0,
+            1
+          ],
+          "fps": 3,
+          "loop": true
+        },
+        "front_walk": {
+          "frames": [
+            2,
+            3
+          ],
+          "fps": 7,
+          "loop": true
+        },
+        "front_attack": {
+          "frames": [
+            4,
+            5
+          ],
+          "fps": 10,
+          "loop": false
+        },
+        "front_hit": {
+          "frames": [
+            6
+          ],
+          "fps": 6,
+          "loop": false
+        },
+        "front_faint": {
+          "frames": [
+            7
+          ],
+          "fps": 4,
+          "loop": false
+        },
+        "back_idle": {
+          "frames": [
+            8,
+            9
+          ],
+          "fps": 3,
+          "loop": true
+        },
+        "back_attack": {
+          "frames": [
+            12,
+            13
+          ],
+          "fps": 10,
+          "loop": false
+        }
+      }
+    },
+    {
+      "id": "025_ferroguard",
+      "path": "/assets/creatures/025_ferroguard_sheet.png",
+      "portraitPath": "/assets/creatures/025_ferroguard.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "animations": {
+        "front_idle": {
+          "frames": [
+            0,
+            1
+          ],
+          "fps": 3,
+          "loop": true
+        },
+        "front_walk": {
+          "frames": [
+            2,
+            3
+          ],
+          "fps": 7,
+          "loop": true
+        },
+        "front_attack": {
+          "frames": [
+            4,
+            5
+          ],
+          "fps": 10,
+          "loop": false
+        },
+        "front_hit": {
+          "frames": [
+            6
+          ],
+          "fps": 6,
+          "loop": false
+        },
+        "front_faint": {
+          "frames": [
+            7
+          ],
+          "fps": 4,
+          "loop": false
+        },
+        "back_idle": {
+          "frames": [
+            8,
+            9
+          ],
+          "fps": 3,
+          "loop": true
+        },
+        "back_attack": {
+          "frames": [
+            12,
+            13
+          ],
+          "fps": 10,
+          "loop": false
+        }
+      }
+    },
+    {
+      "id": "026_mindlet",
+      "path": "/assets/creatures/026_mindlet_sheet.png",
+      "portraitPath": "/assets/creatures/026_mindlet.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "animations": {
+        "front_idle": {
+          "frames": [
+            0,
+            1
+          ],
+          "fps": 3,
+          "loop": true
+        },
+        "front_walk": {
+          "frames": [
+            2,
+            3
+          ],
+          "fps": 7,
+          "loop": true
+        },
+        "front_attack": {
+          "frames": [
+            4,
+            5
+          ],
+          "fps": 10,
+          "loop": false
+        },
+        "front_hit": {
+          "frames": [
+            6
+          ],
+          "fps": 6,
+          "loop": false
+        },
+        "front_faint": {
+          "frames": [
+            7
+          ],
+          "fps": 4,
+          "loop": false
+        },
+        "back_idle": {
+          "frames": [
+            8,
+            9
+          ],
+          "fps": 3,
+          "loop": true
+        },
+        "back_attack": {
+          "frames": [
+            12,
+            13
+          ],
+          "fps": 10,
+          "loop": false
+        }
+      }
+    },
+    {
+      "id": "027_astralux",
+      "path": "/assets/creatures/027_astralux_sheet.png",
+      "portraitPath": "/assets/creatures/027_astralux.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "animations": {
+        "front_idle": {
+          "frames": [
+            0,
+            1
+          ],
+          "fps": 3,
+          "loop": true
+        },
+        "front_walk": {
+          "frames": [
+            2,
+            3
+          ],
+          "fps": 7,
+          "loop": true
+        },
+        "front_attack": {
+          "frames": [
+            4,
+            5
+          ],
+          "fps": 10,
+          "loop": false
+        },
+        "front_hit": {
+          "frames": [
+            6
+          ],
+          "fps": 6,
+          "loop": false
+        },
+        "front_faint": {
+          "frames": [
+            7
+          ],
+          "fps": 4,
+          "loop": false
+        },
+        "back_idle": {
+          "frames": [
+            8,
+            9
+          ],
+          "fps": 3,
+          "loop": true
+        },
+        "back_attack": {
+          "frames": [
+            12,
+            13
+          ],
+          "fps": 10,
+          "loop": false
+        }
+      }
+    },
+    {
+      "id": "028_wisplight",
+      "path": "/assets/creatures/028_wisplight_sheet.png",
+      "portraitPath": "/assets/creatures/028_wisplight.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "animations": {
+        "front_idle": {
+          "frames": [
+            0,
+            1
+          ],
+          "fps": 3,
+          "loop": true
+        },
+        "front_walk": {
+          "frames": [
+            2,
+            3
+          ],
+          "fps": 7,
+          "loop": true
+        },
+        "front_attack": {
+          "frames": [
+            4,
+            5
+          ],
+          "fps": 10,
+          "loop": false
+        },
+        "front_hit": {
+          "frames": [
+            6
+          ],
+          "fps": 6,
+          "loop": false
+        },
+        "front_faint": {
+          "frames": [
+            7
+          ],
+          "fps": 4,
+          "loop": false
+        },
+        "back_idle": {
+          "frames": [
+            8,
+            9
+          ],
+          "fps": 3,
+          "loop": true
+        },
+        "back_attack": {
+          "frames": [
+            12,
+            13
+          ],
+          "fps": 10,
+          "loop": false
+        }
+      }
+    },
+    {
+      "id": "029_drakeling",
+      "path": "/assets/creatures/029_drakeling_sheet.png",
+      "portraitPath": "/assets/creatures/029_drakeling.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "animations": {
+        "front_idle": {
+          "frames": [
+            0,
+            1
+          ],
+          "fps": 3,
+          "loop": true
+        },
+        "front_walk": {
+          "frames": [
+            2,
+            3
+          ],
+          "fps": 7,
+          "loop": true
+        },
+        "front_attack": {
+          "frames": [
+            4,
+            5
+          ],
+          "fps": 10,
+          "loop": false
+        },
+        "front_hit": {
+          "frames": [
+            6
+          ],
+          "fps": 6,
+          "loop": false
+        },
+        "front_faint": {
+          "frames": [
+            7
+          ],
+          "fps": 4,
+          "loop": false
+        },
+        "back_idle": {
+          "frames": [
+            8,
+            9
+          ],
+          "fps": 3,
+          "loop": true
+        },
+        "back_attack": {
+          "frames": [
+            12,
+            13
+          ],
+          "fps": 10,
+          "loop": false
+        }
+      }
+    },
+    {
+      "id": "030_aetherion",
+      "path": "/assets/creatures/030_aetherion_sheet.png",
+      "portraitPath": "/assets/creatures/030_aetherion.png",
+      "frameWidth": 48,
+      "frameHeight": 48,
+      "animations": {
+        "front_idle": {
+          "frames": [
+            0,
+            1
+          ],
+          "fps": 3,
+          "loop": true
+        },
+        "front_walk": {
+          "frames": [
+            2,
+            3
+          ],
+          "fps": 7,
+          "loop": true
+        },
+        "front_attack": {
+          "frames": [
+            4,
+            5
+          ],
+          "fps": 10,
+          "loop": false
+        },
+        "front_hit": {
+          "frames": [
+            6
+          ],
+          "fps": 6,
+          "loop": false
+        },
+        "front_faint": {
+          "frames": [
+            7
+          ],
+          "fps": 4,
+          "loop": false
+        },
+        "back_idle": {
+          "frames": [
+            8,
+            9
+          ],
+          "fps": 3,
+          "loop": true
+        },
+        "back_attack": {
+          "frames": [
+            12,
+            13
+          ],
+          "fps": 10,
+          "loop": false
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "title": "EvoVerse API & Arena Telemetry",
+  "panels": [
+    { "title": "HTTP Requests Total", "targets": [{ "expr": "evoverse_requests_total" }] },
+    { "title": "Connected Arena WebSockets", "targets": [{ "expr": "evoverse_ws_clients" }] }
+  ]
+}

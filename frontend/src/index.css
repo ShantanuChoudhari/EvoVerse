@@ -1,0 +1,92 @@
+@import "tailwindcss";
+
+@layer base {
+  html, body, #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    background-color: #10141f;
+    color: #f8f4e4;
+    font-family: 'VT323', ui-monospace, SFMono-Regular, Menlo, monospace;
+    image-rendering: pixelated;
+  }
+
+  canvas {
+    image-rendering: pixelated;
+    image-rendering: crisp-edges;
+  }
+}
+
+.font-pixel-title {
+  font-family: 'Press Start 2P', ui-monospace, monospace;
+}
+
+.font-pixel-body {
+  font-family: 'VT323', ui-monospace, monospace;
+}
+
+/* Classic GBA / DS Retro RPG Box */
+.rpg-box {
+  background-color: #f8f4e4;
+  color: #1f2433;
+  border: 4px solid #262b3d;
+  box-shadow:
+    inset 0 0 0 3px #d6cbb0,
+    0 6px 0 rgba(14, 17, 26, 0.75);
+}
+
+.rpg-box-dark {
+  background-color: #1d2233;
+  color: #f8f4e4;
+  border: 3px solid #4d5878;
+  box-shadow:
+    inset 0 0 0 2px #111420,
+    0 4px 0 rgba(8, 10, 16, 0.85);
+}
+
+.rpg-btn {
+  background-color: #e9e0c5;
+  color: #1f2433;
+  border: 3px solid #262b3d;
+  box-shadow: inset -2px -2px 0 #c2b591, inset 2px 2px 0 #fffdf5;
+  transition: transform 60ms ease;
+  cursor: pointer;
+}
+
+.rpg-btn:hover:not(:disabled) {
+  background-color: #f6eed6;
+}
+
+.rpg-btn:active:not(:disabled) {
+  transform: translateY(2px);
+  box-shadow: inset 2px 2px 0 #c2b591;
+}
+
+.rpg-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+.rpg-btn-primary {
+  background-color: #3b82d6;
+  color: #ffffff;
+  border: 3px solid #182338;
+  box-shadow: inset -2px -2px 0 #265ea6, inset 2px 2px 0 #6fb0f5;
+  cursor: pointer;
+}
+
+.rpg-btn-primary:hover:not(:disabled) {
+  background-color: #4992e8;
+}
+
+.pixel-scroll::-webkit-scrollbar {
+  width: 8px;
+}
+.pixel-scroll::-webkit-scrollbar-track {
+  background: #171b29;
+}
+.pixel-scroll::-webkit-scrollbar-thumb {
+  background: #536084;
+  border: 2px solid #171b29;
+}
